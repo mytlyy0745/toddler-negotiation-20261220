@@ -8,7 +8,7 @@ can't-count-yet loophole that lands on the first read.
 import os
 
 ENTRY_TEXT = (
-    "You said five more minutes, but I don't know counting yet, "
+    "You said five more minutes, but I can't count yet, "
     "so I still have all five, okay?"
 )
 
