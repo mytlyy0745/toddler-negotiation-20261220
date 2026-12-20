@@ -1,14 +1,14 @@
 """Toddler's One-Line Negotiation — judged-artifact text entry.
 
 Writes a single funny line a toddler says while negotiating with a
-parent over bedtime: simple words, toddler logic, and a counting
-loophole that lands on the first read.
+parent over bedtime: simple words, toddler logic, and a
+can't-count-yet loophole that lands on the first read.
 """
 
 import os
 
 ENTRY_TEXT = (
-    "You said five more minutes, but I not start counting yet, "
+    "You said five more minutes, but I don't know counting yet, "
     "so I still have all five, okay?"
 )
 
